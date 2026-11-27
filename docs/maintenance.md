@@ -11,6 +11,16 @@ If a new Kubernetes is released, please update the following files.
 
 If Kubernetes or controller-runtime API has changed, please fix the relevant source code.
 
+The Dockerfile Pin workflow checks that the image tags in `Dockerfile` still
+resolve to their pinned digests. It runs when related files change. To run the
+check locally from the repository root after setting up aqua:
+
+```bash
+aqua exec -- dockerfile-pin check --verify-tag -f Dockerfile
+```
+
+If a tag has been moved upstream, confirm the change before updating the pin.
+
 ## How to update supported Argo CD
 
 Cattage supports one Argo CD version.
