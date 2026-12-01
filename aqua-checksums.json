@@ -21,23 +21,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/argoproj/argo-cd/v3.3.16/argocd-darwin-amd64",
-      "checksum": "73EBACB0D1FDF192B19EA56F75FC3E8A6F6552A3B9CE558B08FD6E81F16B0F84",
+      "id": "github_release/github.com/argoproj/argo-cd/v3.5.9/argocd-darwin-amd64",
+      "checksum": "FA3D1BBA96A00B294D07B361EE5D62D23C245BBC51C84CCBF698A9096BB1AB12",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/argoproj/argo-cd/v3.3.16/argocd-darwin-arm64",
-      "checksum": "A63461B314AD28702249F15104918A76979009AF5958B62F26EFBF68E578CC4A",
+      "id": "github_release/github.com/argoproj/argo-cd/v3.5.9/argocd-darwin-arm64",
+      "checksum": "B53D6344080DD96B81F9806690FA650BD699E63D6A25FBA749209B74FE99E7EF",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/argoproj/argo-cd/v3.3.16/argocd-linux-amd64",
-      "checksum": "116D6B4A2ED75E32FA01C3194D55021D63D29E43E02AC48CC0F39DBF4745B645",
+      "id": "github_release/github.com/argoproj/argo-cd/v3.5.9/argocd-linux-amd64",
+      "checksum": "FCB9FB3D9DCE5C947477DC6F1E94BD035AC9207725C915F163D4FCC6A0338C2A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/argoproj/argo-cd/v3.3.16/argocd-linux-arm64",
-      "checksum": "F378B50542F5636DC3E1B16BED4DED5E3441FD1E711461BA55067EE5E8DBC526",
+      "id": "github_release/github.com/argoproj/argo-cd/v3.5.9/argocd-linux-arm64",
+      "checksum": "C99BB1414AD32A72FDE7E0EE6A811E4B967D4B19FFFCF742479C5CF85B117073",
       "algorithm": "sha256"
     },
     {
@@ -73,26 +73,6 @@
     {
       "id": "github_release/github.com/dominikh/go-tools/2026.2.1/staticcheck_linux_arm64.tar.gz",
       "checksum": "594421F28BA620EA14B98377CB84A309CF73CC420BA0F52F30C7FA4D92FD2B0E",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/kubernetes-sigs/controller-runtime/v0.23.3/setup-envtest-darwin-amd64",
-      "checksum": "AF4F2F55145370FF06F0EDEA64FDCD661E1E9B1197E1186751B96078B7E1CF05",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/kubernetes-sigs/controller-runtime/v0.23.3/setup-envtest-darwin-arm64",
-      "checksum": "8FF44A983A5E834187EBB42EE9B97C6604186F85C0BD862A23B4EE52AC859DD9",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/kubernetes-sigs/controller-runtime/v0.23.3/setup-envtest-linux-amd64",
-      "checksum": "90564D1CA65FEDDD5E0CC817632BA55EE82727212ED455245146B409E8A6BC16",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "github_release/github.com/kubernetes-sigs/controller-runtime/v0.23.3/setup-envtest-linux-arm64",
-      "checksum": "4599BE79ED56DA1869EED73DD7AE956954519FD6CDDE23227CE6844F0B7705AF",
       "algorithm": "sha256"
     },
     {
@@ -263,26 +243,6 @@
     {
       "id": "github_release/github.com/tilt-dev/tilt/v0.37.7/tilt.0.37.7.mac.x86_64.tar.gz",
       "checksum": "2022E675F9A32CDC651E8096A12CAA38720BE2D692D7347798607873A107FD61",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "http/dl.k8s.io/v1.35.10/bin/darwin/amd64/kubectl",
-      "checksum": "4787E20D9029871845D8A57BF56F533870F5D98D9CF3B82B6F5E2AD5EAEEE3A3",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "http/dl.k8s.io/v1.35.10/bin/darwin/arm64/kubectl",
-      "checksum": "77EC066F3404EDB81760865C9CD812D03C25E9A89AA0349FD3C1AA60BD5FB068",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "http/dl.k8s.io/v1.35.10/bin/linux/amd64/kubectl",
-      "checksum": "C49A28F1F4EFC4D475ED05F47F2CE8E563BF7BEF69ED77FE1B924EA6D83B6327",
-      "algorithm": "sha256"
-    },
-    {
-      "id": "http/dl.k8s.io/v1.35.10/bin/linux/arm64/kubectl",
-      "checksum": "283F1BE6A46B3695B625E25030106B8FFE18BD0D3A900F5B65C259CA407F04F5",
       "algorithm": "sha256"
     },
     {
