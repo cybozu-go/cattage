@@ -10,21 +10,21 @@ checksum:
   - darwin
 registries:
   - type: standard
-    ref: v4.579.0 # renovate: depName=aquaproj/aqua-registry
+    ref: v4.588.0 # renovate: depName=aquaproj/aqua-registry
 packages:
   - name: argoproj/argo-cd@v3.5.9
   - name: clamoriniere/crd-to-markdown@v0.0.3
   - name: GoogleContainerTools/container-structure-test@v1.22.1
-  - name: helm/helm@v4.2.4
+  - name: helm/helm@v4.3.2
   - name: kubernetes/kubectl@v1.36.6
   - name: kubernetes-sigs/controller-runtime/setup-envtest@v0.24.1
   - name: kubernetes-sigs/controller-tools/controller-gen@v0.21.0
   - name: kubernetes-sigs/kind@v0.33.0
   - name: kubernetes-sigs/kubebuilder@v4.14.0
   - name: kubernetes-sigs/kustomize@kustomize/v5.8.3
-  - name: mikefarah/yq@v4.53.6
+  - name: mikefarah/yq@v4.54.3
   - name: rust-lang/mdBook@v0.5.4
-  - name: tilt-dev/ctlptl@v0.9.5
-  - name: tilt-dev/tilt@v0.37.7
-  - name: dominikh/go-tools/staticcheck@2026.2.1
-  - name: suzuki-shunsuke/pinact@v4.1.1
+  - name: tilt-dev/ctlptl@v0.9.6
+  - name: tilt-dev/tilt@v0.37.9
+  - name: dominikh/go-tools/staticcheck@2026.2.2
+  - name: suzuki-shunsuke/pinact@v5.0.2
