@@ -21,23 +21,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/argoproj/argo-cd/v3.5.9/argocd-darwin-amd64",
-      "checksum": "FA3D1BBA96A00B294D07B361EE5D62D23C245BBC51C84CCBF698A9096BB1AB12",
+      "id": "github_release/github.com/argoproj/argo-cd/v3.5.13/argocd-darwin-amd64",
+      "checksum": "0FE12A1D4551DDAAA2F7E5685B2E1D7531DECA0365081E79B58D02C779C7D98C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/argoproj/argo-cd/v3.5.9/argocd-darwin-arm64",
-      "checksum": "B53D6344080DD96B81F9806690FA650BD699E63D6A25FBA749209B74FE99E7EF",
+      "id": "github_release/github.com/argoproj/argo-cd/v3.5.13/argocd-darwin-arm64",
+      "checksum": "BCEEF47F81BEA8DE63DBF20ABCCD3E1B7310A7FB751D6F696E46BC117821B5F0",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/argoproj/argo-cd/v3.5.9/argocd-linux-amd64",
-      "checksum": "FCB9FB3D9DCE5C947477DC6F1E94BD035AC9207725C915F163D4FCC6A0338C2A",
+      "id": "github_release/github.com/argoproj/argo-cd/v3.5.13/argocd-linux-amd64",
+      "checksum": "74B323C582F76EB796A584A04465124AF2045E252D1DF4F431E97A36D1234CDD",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/argoproj/argo-cd/v3.5.9/argocd-linux-arm64",
-      "checksum": "C99BB1414AD32A72FDE7E0EE6A811E4B967D4B19FFFCF742479C5CF85B117073",
+      "id": "github_release/github.com/argoproj/argo-cd/v3.5.13/argocd-linux-arm64",
+      "checksum": "2D16ED5F05E1308A22D4735DE53352BF5FAE630EB1388CE37F56FC777FE7C622",
       "algorithm": "sha256"
     },
     {
@@ -286,8 +286,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.588.0/registry.yaml",
-      "checksum": "BC6F4385719B0ACCFB43FC1BE4A8813C63F245AAC3F89EC8A84081CF047B87E5",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.609.0/registry.yaml",
+      "checksum": "BCFE2CA3FDD5691AAE04A07F3FE2BE84A55A34332775BE7BFD45F6294975CBB2",
       "algorithm": "sha256"
     }
   ]
