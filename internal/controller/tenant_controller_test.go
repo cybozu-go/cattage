@@ -572,7 +572,7 @@ var _ = Describe("Tenant controller", Ordered, func() {
 		tenant.Spec.RootNamespaces = []cattagev1beta1.RootNamespaceSpec{}
 		err = k8sClient.Update(ctx, tenant)
 		Expect(err).To(HaveOccurred())
-		Expect(err.Error()).Should(ContainSubstring("\"y-team\" is invalid: spec.rootNamespaces: Invalid value: 0: spec.rootNamespaces in body should have at least 1 items"))
+		Expect(err.Error()).Should(MatchRegexp(`"y-team" is invalid: spec\.rootNamespaces: .*at least 1 item`))
 	})
 
 	It("should remove tenant", func() {
