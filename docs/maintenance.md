@@ -6,6 +6,8 @@ Cattage supports the three latest Kubernetes versions.
 If a new Kubernetes is released, please update the following files.
 
 - Update Kubernetes version in `e2e/Makefile`, `.github/workflows/ci.yaml` and `cluster.yaml`.
+- Update `ENVTEST_K8S_VERSION` in `Makefile` to the same minor version as `k8s.io/*` in `go.mod`.
+- Update `ENVTEST_INDEX_COMMIT` in `Makefile` to a [controller-tools commit](https://github.com/kubernetes-sigs/controller-tools/commits/main/envtest-releases.yaml) whose `envtest-releases.yaml` contains that version.
 - Update kubectl version in `aqua.yaml`.
 - Update `k8s.io/*` and `sigs.k8s.io/controller-runtime` packages version in `go.mod`.
 

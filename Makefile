@@ -1,6 +1,11 @@
 # Tool versions
 CTRL_RUNTIME_VERSION := $(shell awk '/sigs.k8s.io\/controller-runtime/ {print substr($$2, 2)}' go.mod)
 ARGOCD_VERSION := $(shell awk -F '@v' '/argoproj\/argo-cd/ {print $$2}' aqua.yaml)
+# Kubernetes version for envtest. Keep the minor version in sync with k8s.io/* in go.mod.
+ENVTEST_K8S_VERSION := 1.36.2
+# Commit of kubernetes-sigs/controller-tools. This pins the checksums of the envtest binaries.
+ENVTEST_INDEX_COMMIT := 003c7571533184de7dff0577f106ae6866de4388
+ENVTEST_INDEX := https://raw.githubusercontent.com/kubernetes-sigs/controller-tools/$(ENVTEST_INDEX_COMMIT)/envtest-releases.yaml
 
 # Test tools
 BIN_DIR := $(shell pwd)/bin
@@ -82,9 +87,9 @@ crds:
 
 .PHONY: envtest
 envtest: crds
-	source <(setup-envtest use -p env); \
+	source <(setup-envtest use -p env --index $(ENVTEST_INDEX) $(ENVTEST_K8S_VERSION)); \
 		go test -v -count 1 -race ./internal/controller -ginkgo.v -ginkgo.fail-fast
-	source <(setup-envtest use -p env); \
+	source <(setup-envtest use -p env --index $(ENVTEST_INDEX) $(ENVTEST_K8S_VERSION)); \
 		go test -v -count 1 -race ./internal/hooks -ginkgo.v -ginkgo.fail-fast
 
 .PHONY: test
